@@ -1,0 +1,2101 @@
+nohup: ignoring input
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+ * Serving Flask app 'main'
+ * Debug mode: on
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://91.99.237.55:8000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:__main__:🇪🇸 Spain residents request received
+INFO:algo_spain_residents:🇪🇸 SOFT filtering applied: 20 cities with bonus/malus system
+INFO:__main__:✅ Spain recommendations: 3 cities
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 19:50:30] "POST /api/spain-residents/recommendations HTTP/1.0" 200 -
+INFO:__main__:🇪🇸 Spain residents request received
+INFO:algo_spain_residents:🇪🇸 SOFT filtering applied: 20 cities with bonus/malus system
+INFO:__main__:✅ Spain recommendations: 3 cities
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 19:50:37] "POST /api/spain-residents/recommendations HTTP/1.0" 200 -
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:05:45] "GET /api/usa-residents/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:05:45] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:17:14] "GET /api/usa-residents/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:17:14] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:17:19] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/algo_spain_residents.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  🇪🇸 SpainResidents: 20 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug: * Detected change in '/var/www/Revolutionnary/platform/backend/main.py', reloading
+🔑 Stripe Mode: live
+🔑 Stripe Public Key: pk_live_51Rw32WBQYmJ...
+🔑 Stripe Secret Key: sk_live_51Rw32WBQYmJ...
+
+🎯 REVOLUTIONARY BACKEND - ZINEINSIGHT PLATFORM
+=============================================
+🌐 Gateway unifié pour intelligence totale
+
+📊 SERVICES INTÉGRÉS:
+├── 🏙️ ZScore v2.0.0      → 20 pays, 49 critères
+├── 🇺🇸 USA Residents     → 30 villes, 27 critères
+├── 🇫🇷 France Residents  → 30 villes, 27 critères
+├── 🇨🇦 Canada Residents  → 30 villes, 27 critères
+├── 🇬🇧 UK Residents      → 30 villes, 27 critères
+├── 💼 SkillGraph v1.0.0   → 10 secteurs, 53 critères
+└── 💰 Wealth v0.9.0       → 6 marchés, 46 critères
+
+🔥 TOTAL: 7 services avec 256+ critères d'intelligence personnalisée !
+
+🌍 Running on: http://localhost:8000
+📱 Environment: Development
+🛡️ Security: Flexible (HTTP OK)
+💳 Stripe: Test mode
+    
+INFO:werkzeug: * Restarting with stat
+INFO:core.security_middleware:🔒 Security middleware registered with Flask app
+INFO:core.security_middleware:🛡️ SecurityMiddleware initialized
+INFO:core.security_middleware:✅ Environment variables validated
+INFO:__main__:✅ Environment validation successful
+INFO:core.data_loader:📊 DataLoader initialized with root: /var/www/Revolutionnary/platform/backend/data_v2
+INFO:core.data_loader:🚀 Preloading essential data...
+INFO:core.data_loader:✅ Loaded villes_world.json: 2 items
+INFO:core.data_loader:🌍 World cities loaded: 2 cities
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/countries/config.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_france.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_canada.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_usa.json
+ERROR:core.data_loader:❌ File not found: /var/www/Revolutionnary/platform/backend/data_v2/cities/villes_uk.json
+INFO:core.data_loader:✅ Essential data preloaded: 1 files cached
+INFO:__main__:📊 Data preloaded: {'world_cities': 2, 'countries_config': False, 'cached_files': 1}
+INFO:algo_canada_residents:🇨🇦 Données Canada chargées: 29 villes
+INFO:algo_uk_residents:🇬🇧 Données UK chargées: 30 villes
+INFO:algo_australia_residents:🇦🇺 Australia Residents Algorithm v1.0.0 initialized with 15 cities
+INFO:algo_spain_residents:🇪🇸 Spain Residents Algorithm v1.0.0 initialized with 20 cities
+INFO:core.base_algorithm:✅ skillgraph Algorithm v1.0.0 initialized
+INFO:services.skillgraph.algorithm:✅ SkillGraph Algorithm v1.0.0 initialized - 10 sectors
+INFO:core.base_algorithm:✅ wealth Algorithm v0.9.0 initialized
+INFO:services.wealth.algorithm:✅ Wealth Algorithm v0.9.0 initialized - 6 markets
+INFO:__main__:✅ All algorithms initialized:
+INFO:__main__:  🏙️ ZScore: 40 countries
+INFO:__main__:  🇺🇸 USAResidents: 47 cities
+INFO:__main__:  🇫🇷 FranceResidents: 48 cities
+INFO:__main__:  🇨🇦 CanadaResidents: 29 cities
+INFO:__main__:  �� UKResidents: 30 cities
+INFO:__main__:  🇪🇸 SpainResidents: 20 cities
+INFO:__main__:  💼 SkillGraph: 10 sectors
+INFO:__main__:  💰 Wealth: 6 markets
+INFO:auth.auth_manager:🔐 AuthManager initialized
+INFO:auth.auth_manager:🔐 Auth system initialized
+INFO:auth.paywall_manager:💰 PaywallManager initialized with 3 tiers
+INFO:auth.freemium_manager:💰 FreemiumManager initialized
+INFO:__main__:🔐 Authentication system ready
+INFO:__main__:🌐 All service blueprints registered
+INFO:__main__:🚀 Revolutionary Backend fully initialized!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 507-972-269
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:54:56] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:55:00] "GET /api/usa-residents/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:55:00] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:58:06] "GET /api/usa-residents/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 20:58:06] "GET /api/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 21:00:50] "GET /api/usa-residents/health HTTP/1.0" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Aug/2025 21:00:50] "GET /api/health HTTP/1.0" 200 -
